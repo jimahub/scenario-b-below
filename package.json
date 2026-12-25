@@ -1,0 +1,14 @@
+{
+  "name": "scenario-b-below",
+  "version": "1.0.0",
+  "description": "Scenario B: below-threshold PASS path - on-headers@1.0.2 CVE-2025-7339 (CVSS 3.4 Low)",
+  "main": "index.js",
+  "dependencies": {
+    "express": "4.22.3",
+    "lodash": "4.18.1",
+    "axios": "1.22.0",
+    "dotenv": "16.6.1",
+    "cors": "2.8.6",
+    "on-headers": "1.0.2"
+  }
+}
